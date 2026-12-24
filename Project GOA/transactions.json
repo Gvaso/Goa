@@ -1,0 +1,16 @@
+[
+    {
+        "user_id": 4,
+        "type": "Transfer sent",
+        "amount": 1500.0,
+        "details": "Sent to Kuta",
+        "date": "2026-12-20 09:32:49"
+    },
+    {
+        "user_id": 2,
+        "type": "Transfer received",
+        "amount": 1500.0,
+        "details": "Received from Saba",
+        "date": "2026-12-20 09:32:49"
+    }
+]

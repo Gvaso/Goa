@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Gvaska",
+        "password": "12345",
+        "account_number": "483920174628391057284619305728194620",
+        "balance": 0
+    },
+    {
+        "id": 2,
+        "name": "Kuta",
+        "password": "Kutaladze",
+        "account_number": "122506040586398524685372127927437792",
+        "balance": 1500.0
+    },
+    {
+        "id": 4,
+        "name": "Saba",
+        "password": "saba2010",
+        "account_number": "250344962023143158338365327714585826",
+        "balance": 3500.0
+    }
+]
